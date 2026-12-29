@@ -69,7 +69,7 @@ the [security policy](docs/SECURITY.md).
 
 Mario, a natural person in Chile, as a non-profit project whose code is public.
 There is no company behind it and nobody makes money from it. Contact:
-<rgdevment@tisty.app>.
+<rgment@tisty.app>.
 
 ## Its code
 

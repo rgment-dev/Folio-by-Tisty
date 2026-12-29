@@ -71,7 +71,7 @@ Cómo funcionan el cifrado y las firmas, y qué no protegen, está en la
 
 Mario, persona natural en Chile, como proyecto sin fines de lucro y de código
 público. No hay una empresa detrás y nadie gana dinero con él. Contacto:
-<rgdevment@tisty.app>.
+<rgment@tisty.app>.
 
 ## Su código
 

@@ -12,7 +12,7 @@ La app Tisty tiene su propia [política de seguridad](https://github.com/rgment-
 
 **No abras un issue público.** Usa uno de estos canales privados:
 
-- **Correo** <rgdevment@tisty.app>, con asunto `[SECURITY][Folio] descripción corta`.
+- **Correo** <rgment@tisty.app>, con asunto `[SECURITY][Folio] descripción corta`.
 - **GitHub Security Advisory**: la pestaña *Security*, *Report a vulnerability*.
 
 Sirve que el reporte diga qué podría hacer un atacante y a quién, y los pasos
