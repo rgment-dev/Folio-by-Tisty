@@ -94,7 +94,7 @@ This Code of Conduct applies to:
 If you experience or witness unacceptable behavior, please report it by:
 
 1. **Opening a private issue** on GitHub (if the feature is available).
-2. **Emailing the project maintainer** at: **<rgdevment@tisty.app>**
+2. **Emailing the project maintainer** at: **<rgment@tisty.app>**
 
 All complaints will be reviewed and investigated promptly and fairly. We are
 committed to respecting the privacy and security of the reporter.
@@ -113,7 +113,7 @@ committed to respecting the privacy and security of the reporter.
 ### Appeal Process
 
 If you believe you were unfairly moderated, you can appeal by emailing me at
-**<rgdevment@tisty.app>** with:
+**<rgment@tisty.app>** with:
 
 - A brief explanation of why you believe the action was unfair
 - Any relevant context or evidence
@@ -205,7 +205,7 @@ If you have questions about this Code of Conduct:
 
 - [Open an issue](https://github.com/rgment-dev/Folio-by-Tisty/issues) — Ask
   publicly, I'm happy to clarify.
-- [Email me](mailto:rgdevment@tisty.app) — If it's sensitive, reach out privately.
+- [Email me](mailto:rgment@tisty.app) — If it's sensitive, reach out privately.
 
 ### Thank you for helping make Folio by Tisty a welcoming and inclusive project
 

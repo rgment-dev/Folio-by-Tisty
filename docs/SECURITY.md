@@ -12,7 +12,7 @@ The Tisty app has a [security policy of its own](https://github.com/rgment-dev/T
 
 **Do not open a public issue.** Use either private channel:
 
-- **Email** <rgdevment@tisty.app>, subject `[SECURITY][Folio] short description`.
+- **Email** <rgment@tisty.app>, subject `[SECURITY][Folio] short description`.
 - **GitHub Security Advisory**: the *Security* tab, *Report a vulnerability*.
 
 Useful in a report: what an attacker could do and to whom, and the steps to
