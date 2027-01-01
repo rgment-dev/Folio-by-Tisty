@@ -8,9 +8,9 @@
     "node": ">=22.18"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
-    "@cloudflare/vitest-plugin": "1.11.3",
-    "@cloudflare/workers-types": "5.20261211.1",
+    "@biomejs/biome": "2.6.12",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
     "@fontsource-variable/caveat": "5.3.1",
     "@fontsource-variable/fraunces": "5.3.2",
@@ -22,16 +22,16 @@
     "@seriousme/openapi-schema-validator": "^2.12.0",
     "@tisty/contracts": "https://github.com/rgment-dev/Tisty/releases/download/contracts-v1.14.2/tisty-contracts-1.14.2.tgz",
     "@types/node": "^26.6.12",
-    "dompurify": "3.5.1",
-    "js-yaml": "^5.6.0",
+    "dompurify": "3.5.2",
+    "js-yaml": "^5.6.1",
     "jsdom": "^31.3.0",
-    "markdownlint-cli2": "^0.24.2",
+    "markdownlint-cli2": "^0.25.0",
     "micromark": "^4.0.3",
     "micromark-extension-gfm-table": "^2.1.2",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.3",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   },
   "scripts": {
     "prepare": "git config --get core.hooksPath || git config core.hooksPath hooks || echo the hooks are not set: this is not a git clone",
